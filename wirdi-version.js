@@ -1,1 +1,1 @@
-window.WIRDI_LATEST={"code":60,"name":"4.5.23","url":"https://mino982030-sketch.github.io/quran.html","date":"2026-12-21"};
+window.WIRDI_LATEST={"code":61,"name":"4.5.24","url":"https://mino982030-sketch.github.io/quran.html","date":"2026-12-22"};
